@@ -1,1 +1,1 @@
-![‰æ‘œ‚Ìà–¾](https://github.com/nnh/AECalc/wiki/Readme/images/ReadMePic01_1.png)
+![test](https://github.com/nnh/AECalc/wiki/Readme/images/ReadMePic01_1.png)
