@@ -1,6 +1,4 @@
-## 使用方法
+## ファイルのダウンロード方法（動作環境：Windows10、EXCEL2013）
 
-- githubの画面にて「code」のタブをクリックし、「clone or download」をクリックします。
-
-![download_pic](https://github.com/nnh/AECalc/wiki/images/ReadMePic01_1.png)
+[Download manual](Readme_Download)
 
